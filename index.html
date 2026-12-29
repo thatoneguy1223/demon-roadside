@@ -3,169 +3,214 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mobile Demon | Roadside Assistance &amp; Mobile Auto Repair</title>
+  <title>Mobile Demon | Mobile Auto Repair &amp; Roadside Assistance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">MD</span>
-        <span class="brand-text">
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Mobile Demon Home">
+        <span class="brand-badge" aria-hidden="true">MD</span>
+        <span class="brand-copy">
           <strong>Mobile Demon</strong>
-          <small>Roadside &amp; Mobile Auto</small>
+          <span>Roadside &amp; Field Service</span>
         </span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
+
+      <nav class="nav" aria-label="Primary Navigation">
         <a href="#services">Services</a>
-        <a href="#process">How It Works</a>
-        <a href="#coverage">Coverage</a>
-        <a href="#dispatch" class="nav-cta">Request Help</a>
+        <a href="#standards">Standards</a>
+        <a href="#corridor">Service Area</a>
+        <a href="#dispatch" class="nav-btn">Request Dispatch</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span>
-            Mobile Dispatch &bull; Franklin County, MO
-          </div>
-          <h1>Dependable roadside help and mobile repairs where you sit.</h1>
-          <p class="lead">
-            Skip the tow yard wait. Mobile Demon brings commercial-grade diagnostics,
-            battery service, and practical repairs straight to your driveway, lot, or shoulder.
+      <div class="container hero-layout">
+        <div class="hero-main">
+          <p class="kicker"><span class="live-dot" aria-hidden="true"></span> Franklin County Mobile Dispatch</p>
+          <h1>On-site automotive diagnostics and roadside recovery, built to shop standards.</h1>
+          <p class="hero-desc">
+            When a vehicle won&rsquo;t crank, loses a tire, or throws a fault in a parking lot or driveway,
+            Mobile Demon brings structured electrical testing, clean tooling, and transparent quotes directly to you.
           </p>
+
           <div class="hero-actions">
-            <a href="#dispatch" class="btn primary">Request Service</a>
-            <a href="#services" class="btn secondary">Explore Services</a>
+            <a href="#dispatch" class="btn btn-primary">Schedule or Request Dispatch</a>
+            <a href="#services" class="btn btn-outline">View Service Scope</a>
           </div>
-          <ul class="trust-row" aria-label="Highlights">
-            <li><strong>Upfront Quotes</strong><span>Clear pricing before work starts</span></li>
-            <li><strong>On-Site Gear</strong><span>12V diagnostics &amp; heavy jump support</span></li>
-            <li><strong>Flexible Pay</strong><span>Cash App &amp; PayPal accepted</span></li>
-          </ul>
+
+          <dl class="metrics">
+            <div>
+              <dt>Upfront Estimates</dt>
+              <dd>Scope confirmed before labor begins</dd>
+            </div>
+            <div>
+              <dt>12V &amp; Scan Rig</dt>
+              <dd>Battery load tests, draws &amp; DTCs</dd>
+            </div>
+            <div>
+              <dt>Direct Settlement</dt>
+              <dd>Cash App &amp; PayPal on completion</dd>
+            </div>
+          </dl>
         </div>
 
-        <aside class="dispatch-card" aria-label="Quick Dispatch Summary">
-          <div class="card-top">
-            <span class="tag">Dispatch Ready</span>
-            <span class="area">Pacific &amp; Gray Summit</span>
+        <aside class="intake-panel" aria-label="Dispatch Intake Checklist">
+          <div class="intake-head">
+            <span class="intake-label">Dispatch Intake</span>
+            <span class="intake-zone">I-44 &bull; Pacific / Gray Summit</span>
           </div>
-          <h2>What to send when you call or message</h2>
-          <ol class="checklist">
-            <li><strong>Exact pin or cross-streets</strong> (shoulder, parking lot, or driveway)</li>
-            <li><strong>Year, make, model &amp; drivetrain</strong></li>
-            <li><strong>Symptom &amp; warning lights</strong> (no-crank, flat, overheating, brakes)</li>
-          </ol>
-          <div class="card-footer-note">
-            Have your VIN or plate handy if you need parts sourced fast.
+          <h2>Fastest triage details</h2>
+          <p class="intake-sub">Include these three items in your text or message so the truck arrives stocked:</p>
+
+          <ul class="intake-list">
+            <li>
+              <span class="step-tag">01</span>
+              <div>
+                <strong>Exact location &amp; safe side</strong>
+                <p>Drop a map pin, highway milepost/exit, or business lot name.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-tag">02</span>
+              <div>
+                <strong>Vehicle identity</strong>
+                <p>Year, make, model, engine/drivetrain, and VIN if ordering parts.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-tag">03</span>
+              <div>
+                <strong>Failure behavior</strong>
+                <p>No-crank vs. crank-no-start, dash lamps, fluid leaks, or wheel noise.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="intake-foot">
+            <span>Commercial &amp; personal vehicles</span>
+            <a href="#dispatch">Payment options &rarr;</a>
           </div>
         </aside>
       </div>
     </section>
 
     <section id="services" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="section-kicker">Capabilities</span>
-          <h2>Field-ready automotive services</h2>
-          <p>Focused on getting commuters, families, and working rigs moving safely without unnecessary shop delays.</p>
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Service Scope</p>
+          <h2>Practical field repairs without the tow-yard detour</h2>
+          <p>Every call starts with verification&mdash;testing battery health, charging output, and fault codes before recommending replacement parts.</p>
         </div>
 
-        <div class="service-grid">
-          <article class="service-card">
-            <div class="icon-badge">01</div>
-            <h3>Jump Starts &amp; Battery Service</h3>
-            <p>Load testing, high-output jump starts, terminal cleanup, and on-site battery swaps.</p>
+        <div class="services-grid">
+          <article class="service-item">
+            <span class="service-num">01</span>
+            <h3>Jump Starts &amp; Battery Replacement</h3>
+            <p>High-current jump assistance, conductance testing, corrosion remediation, and mobile battery installation.</p>
           </article>
-          <article class="service-card">
-            <div class="icon-badge">02</div>
-            <h3>Flat Tire &amp; Wheel Changes</h3>
-            <p>Safe spare installation, torque-checked lug service, and roadside wheel swaps.</p>
+
+          <article class="service-item">
+            <span class="service-num">02</span>
+            <h3>Tire &amp; Wheel Changeovers</h3>
+            <p>Controlled lifting, spare mounting, hub inspection, and calibrated lug torque checks at the roadside.</p>
           </article>
-          <article class="service-card">
-            <div class="icon-badge">03</div>
+
+          <article class="service-item">
+            <span class="service-num">03</span>
             <h3>Electrical &amp; Scan Diagnostics</h3>
-            <p>DTC code reads, parasitic draw checks, alternator/starter testing, and 12V circuit tracing.</p>
+            <p>Bi-directional code retrieval, parasitic draw isolation, starter/alternator verification, and fuse/relay checks.</p>
           </article>
-          <article class="service-card">
-            <div class="icon-badge">04</div>
+
+          <article class="service-item">
+            <span class="service-num">04</span>
             <h3>Brakes &amp; Light Mechanical</h3>
-            <p>Pads, rotors, belts, sensors, and scheduled driveway maintenance for cars, SUVs, and light trucks.</p>
+            <p>Driveway pad and rotor service, serpentine belts, sensors, fluids, and preventative maintenance.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="process" class="section section-alt">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="section-kicker">Process</span>
-          <h2>Straightforward from dispatch to finish</h2>
+    <section id="standards" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <p class="kicker">Operating Standards</p>
+          <h2>How every dispatch is handled</h2>
         </div>
-        <div class="steps-grid">
-          <div class="step-card">
-            <span class="step-num">1</span>
-            <h3>Share Location &amp; Issue</h3>
-            <p>Send your coordinates or address along with vehicle details so we can stage the right tools.</p>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="process-index">Step 01</div>
+            <h3>Triage &amp; ETA</h3>
+            <p>Confirm safety conditions, access clearance, and realistic arrival window before rolling.</p>
           </div>
-          <div class="step-card">
-            <span class="step-num">2</span>
-            <h3>Confirm Scope &amp; Quote</h3>
-            <p>Review clear diagnostic or repair expectations before any wrench turns.</p>
+          <div class="process-card">
+            <div class="process-index">Step 02</div>
+            <h3>Transparent Quote</h3>
+            <p>Separate diagnostic time from parts and labor so there are no surprise line items.</p>
           </div>
-          <div class="step-card">
-            <span class="step-num">3</span>
-            <h3>Settle &amp; Roll Out</h3>
-            <p>Verify operation on-site and pay quickly via Cash App or PayPal.</p>
+          <div class="process-card">
+            <div class="process-index">Step 03</div>
+            <h3>Verification &amp; Release</h3>
+            <p>Confirm charging voltage, road safety, or fault clearance prior to final payment.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="coverage" class="section">
-      <div class="wrap coverage-grid">
-        <div>
-          <span class="section-kicker">Service Corridor</span>
-          <h2>Primary coverage around I-44 &amp; Franklin County</h2>
-          <p class="muted">
-            Centered on Pacific and Gray Summit with mobile dispatch extending to nearby communities
-            as schedule and traffic allow.
+    <section id="corridor" class="section">
+      <div class="container corridor-layout">
+        <div class="corridor-copy">
+          <p class="kicker">Coverage Corridor</p>
+          <h2>Centered on Pacific &amp; Gray Summit</h2>
+          <p>
+            Primary mobile dispatch covers Franklin County and adjacent I-44 exits, with scheduled
+            driveway appointments for nearby towns depending on bay/route availability.
           </p>
-          <div class="pills">
+          <div class="zone-tags" aria-label="Covered Communities">
             <span>Pacific, MO</span>
             <span>Gray Summit, MO</span>
             <span>Villa Ridge</span>
-            <span>Washington Corridor</span>
-            <span>Eureka / I-44 Exit</span>
-            <span>Union / St. Clair Area</span>
+            <span>Washington</span>
+            <span>Eureka / I-44</span>
+            <span>Union</span>
+            <span>St. Clair</span>
           </div>
         </div>
 
-        <div id="dispatch" class="payment-panel">
-          <span class="section-kicker">Payments &amp; Checkout</span>
-          <h3>Simple settlement on completion</h3>
-          <p>Invoices and service totals can be settled directly using your preferred payment link below.</p>
-          <div class="payment-actions">
-            <a href="https://cash.app/" target="_blank" rel="noopener noreferrer" class="btn primary">Pay with Cash App</a>
-            <a href="https://www.paypal.com/" target="_blank" rel="noopener noreferrer" class="btn secondary">Pay with PayPal</a>
+        <div id="dispatch" class="settlement-card">
+          <p class="kicker">Dispatch &amp; Billing</p>
+          <h2>Settle service securely</h2>
+          <p>
+            Once your quote and completed work are confirmed, submit payment directly using either supported method below.
+          </p>
+
+          <div class="settlement-actions">
+            <a href="https://cash.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pay via Cash App</a>
+            <a href="https://www.paypal.com/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Pay via PayPal</a>
           </div>
-          <p class="fine-print">Always confirm your final quote with Mobile Demon before sending payment.</p>
+
+          <p class="settlement-note">
+            Please verify invoice total with Mobile Demon prior to initiating transfer.
+          </p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
         <strong>Mobile Demon</strong>
-        <span>&copy; 2026 &bull; Pacific &amp; Gray Summit, Missouri</span>
+        <span>&copy; 2026 &bull; Franklin County, Missouri</span>
       </div>
-      <div class="footer-meta">Roadside Assistance &bull; Mobile Diagnostics &bull; Light Repairs</div>
+      <p>Roadside Assistance &bull; Mobile Diagnostics &bull; Light Mechanical</p>
     </div>
   </footer>
 </body>

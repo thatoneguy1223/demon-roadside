@@ -3,105 +3,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mobile Demon — Home</title>
+  <title>Mobile Demon — Roadside &amp; Mobile Mechanic</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <header class="header">
-      <div class="brand">
+  <header class="hero">
+    <div class="wrap">
+      <div class="logo">
         <span class="dot"></span>
-        <h1>MOBILE DEMON</h1>
+        <span>MOBILE DEMON</span>
       </div>
-      <div class="clock-box">
-        <div id="clock" class="clock">--:--:--</div>
-        <div id="date" class="date">Loading...</div>
+      <h1>Fast Roadside &amp; Mobile Auto Help</h1>
+      <p class="tagline">Serving Pacific, Gray Summit, and surrounding Franklin County, MO — we come to you.</p>
+      <div class="cta-row">
+        <a href="#request" class="btn primary">Request Help</a>
+        <a href="#services" class="btn ghost">View Services</a>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <form class="search-bar" action="https://www.google.com/search" method="GET" target="_blank">
-      <input type="text" name="q" placeholder="Search Google..." autocomplete="off" autofocus />
-      <button type="submit">Search</button>
-    </form>
-
-    <section class="section">
-      <h2>Roadside &amp; Auto</h2>
-      <div class="grid">
-        <a class="link-card" href="https://vpic.nhtsa.dot.gov/decoder/" target="_blank">
-          <span class="title">VIN Decoder</span>
-          <span class="desc">NHTSA vPIC Lookup</span>
-        </a>
-        <a class="link-card" href="https://www.faxvin.com/license-plate-lookup" target="_blank">
-          <span class="title">Plate Lookup</span>
-          <span class="desc">License Plate Check</span>
-        </a>
-        <a class="link-card" href="https://www.rockauto.com/" target="_blank">
-          <span class="title">RockAuto</span>
-          <span class="desc">Parts Catalog</span>
-        </a>
-        <a class="link-card" href="https://www.alldata.com/" target="_blank">
-          <span class="title">ALLDATA</span>
-          <span class="desc">Repair Info</span>
-        </a>
-        <a class="link-card" href="https://www.google.com/maps" target="_blank">
-          <span class="title">Google Maps</span>
-          <span class="desc">Routing &amp; Dispatch</span>
-        </a>
+  <main class="wrap">
+    <section id="services" class="block">
+      <h2>Services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Jump Starts &amp; Batteries</h3>
+          <p>Dead battery? We test, jump, or replace batteries right where you are parked.</p>
+        </div>
+        <div class="card">
+          <h3>Flat Tire &amp; Spare Swap</h3>
+          <p>Safe roadside tire changes so you can get back on the road quickly.</p>
+        </div>
+        <div class="card">
+          <h3>Mobile Diagnostics</h3>
+          <p>Check-engine light scans, no-start troubleshooting, and 12V electrical checks.</p>
+        </div>
+        <div class="card">
+          <h3>Brakes &amp; Light Repairs</h3>
+          <p>Driveway brake jobs, belts, alternators, starters, and general maintenance.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Business</h2>
-      <div class="grid">
-        <a class="link-card" href="customer.html" target="_blank">
-          <span class="title">Customer Site</span>
-          <span class="desc">Public Landing Page</span>
-        </a>
-        <a class="link-card" href="https://mail.google.com/" target="_blank">
-          <span class="title">Gmail</span>
-          <span class="desc">Inbox &amp; Quotes</span>
-        </a>
-        <a class="link-card" href="https://cash.app/" target="_blank">
-          <span class="title">Cash App</span>
-          <span class="desc">Payments</span>
-        </a>
-        <a class="link-card" href="https://www.paypal.com/" target="_blank">
-          <span class="title">PayPal</span>
-          <span class="desc">Payments &amp; Invoices</span>
-        </a>
+    <section class="block">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <p><strong>Reach Out</strong> — Send your location, vehicle year/make/model, and what happened.</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <p><strong>Get a Quote</strong> — Upfront pricing before any work starts.</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <p><strong>Back on the Road</strong> — Pay easily on-site once the job is done.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section csv-section">
-      <div class="csv-header">
-        <h2>CSV Decoder &amp; PDF Export</h2>
-        <span id="rowBadge" class="badge hidden">0 rows</span>
-      </div>
-
-      <div id="dropZone" class="drop-zone">
-        <p>Drag &amp; drop a <strong>.csv</strong> file here, or click to browse</p>
-        <input type="file" id="csvFile" accept=".csv,text/csv" hidden />
-      </div>
-
-      <textarea id="csvInput" rows="4" placeholder="Or paste raw CSV data here..."></textarea>
-
-      <div class="csv-controls">
-        <button id="decodeBtn" type="button" class="btn primary">Decode CSV</button>
-        <input type="text" id="filterInput" class="filter-input" placeholder="Filter rows..." disabled />
-        <button id="copyJsonBtn" type="button" class="btn" disabled>Copy as JSON</button>
-        <button id="exportPdfBtn" type="button" class="btn accent" disabled>Export to PDF</button>
-        <button id="clearCsvBtn" type="button" class="btn danger">Clear</button>
-      </div>
-
-      <div id="csvStatus" class="status"></div>
-
-      <div id="printTitle" class="print-only"></div>
-      <div id="tableWrap" class="table-wrap hidden">
-        <table id="csvTable"></table>
+    <section id="request" class="block payment-box">
+      <h2>Request Help &amp; Easy Payments</h2>
+      <p>We accept <strong>Cash App</strong> and <strong>PayPal</strong> for fast, simple payment when your service is complete.</p>
+      <div class="cta-row">
+        <a href="https://cash.app/" target="_blank" rel="noopener noreferrer" class="btn primary">Pay with Cash App</a>
+        <a href="https://www.paypal.com/" target="_blank" rel="noopener noreferrer" class="btn ghost">Pay with PayPal</a>
       </div>
     </section>
-  </div>
+  </main>
 
-  <script src="app.js"></script>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Mobile Demon — Pacific / Gray Summit, MO</span>
+      <span>Mobile Automotive &amp; Roadside Assistance</span>
+    </div>
+  </footer>
 </body>
 </html>

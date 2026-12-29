@@ -1,0 +1,368 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  padding: 24px 16px 48px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #21262d;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ef4444;
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.7);
+}
+
+.brand h1 {
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+  color: #f59e0b;
+}
+
+.clock-box {
+  text-align: right;
+}
+
+.clock {
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.date {
+  font-size: 0.85rem;
+  color: #8b949e;
+}
+
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  background: #161b22;
+  color: #e6edf3;
+  font-size: 1rem;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: #f59e0b;
+}
+
+.search-bar button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #f59e0b;
+  color: #0d1117;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: #fbbf24;
+}
+
+.section {
+  margin-bottom: 28px;
+}
+
+.section h2 {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8b949e;
+  margin-bottom: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 12px;
+}
+
+.link-card {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.link-card:hover {
+  border-color: #f59e0b;
+  transform: translateY(-2px);
+}
+
+.link-card .title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #f0f6fc;
+}
+
+.link-card .desc {
+  font-size: 0.8rem;
+  color: #8b949e;
+  margin-top: 2px;
+}
+
+.csv-section {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.csv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.csv-header h2 {
+  margin-bottom: 0;
+  color: #f59e0b;
+}
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.15);
+  color: #f59e0b;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.drop-zone {
+  border: 2px dashed #30363d;
+  border-radius: 8px;
+  padding: 18px;
+  text-align: center;
+  color: #8b949e;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.drop-zone:hover,
+.drop-zone.dragover {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.06);
+  color: #e6edf3;
+}
+
+textarea#csvInput {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  resize: vertical;
+  margin-bottom: 12px;
+}
+
+.csv-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.filter-input {
+  flex: 1;
+  min-width: 160px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #e6edf3;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #21262d;
+  color: #e6edf3;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn.primary {
+  background: #f59e0b;
+  color: #0d1117;
+  border-color: #f59e0b;
+}
+
+.btn.accent {
+  background: #238636;
+  color: #fff;
+  border-color: #2ea043;
+}
+
+.btn.danger {
+  background: transparent;
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.status {
+  font-size: 0.85rem;
+  min-height: 1.2em;
+  margin-bottom: 10px;
+  color: #8b949e;
+}
+
+.status.ok { color: #3fb950; }
+.status.err { color: #ef4444; }
+
+.table-wrap {
+  max-height: 380px;
+  overflow: auto;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+thead th {
+  position: sticky;
+  top: 0;
+  background: #21262d;
+  color: #f59e0b;
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #30363d;
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #21262d;
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.hidden { display: none !important; }
+.print-only { display: none; }
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 0.4in;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+    padding: 0;
+  }
+
+  .header,
+  .search-bar,
+  .section:not(.csv-section),
+  .csv-header,
+  .drop-zone,
+  #csvInput,
+  .csv-controls,
+  .status {
+    display: none !important;
+  }
+
+  .csv-section {
+    border: none;
+    padding: 0;
+    background: #fff;
+  }
+
+  .print-only {
+    display: block;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #000;
+  }
+
+  .table-wrap {
+    max-height: none;
+    overflow: visible;
+    border: none;
+  }
+
+  table {
+    font-size: 9pt;
+    border: 1px solid #999;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  thead th {
+    position: static;
+    background: #eee !important;
+    color: #000 !important;
+    border: 1px solid #999;
+  }
+
+  tbody td {
+    border: 1px solid #ccc;
+    color: #000;
+  }
+}

@@ -1,4 +1,5 @@
 // Put your dispatch number here, e.g. "+16365550123", to send requests by text.
+const FORM_URL = ""; // your Cloudflare Worker address, https://....workers.dev
 const PHONE = "";
 const CASH_APP = ""; // your $cashtag, e.g. "$YourName"
 const PAYPAL = "";   // your PayPal.Me name
@@ -13,7 +14,6 @@ if (form) {
   const $ = id => document.getElementById(id);
   const need = new URLSearchParams(location.search).get("need");
   if ([...$("need").options].some(o => o.value === need)) $("need").value = need;
-  if (PHONE) $("send").textContent = "Text my request";
   $("gps").onclick = () => {
     if (!navigator.geolocation) { $("status").textContent = "GPS isn't available. Type your location."; return; }
     $("status").textContent = "Finding you…";
@@ -46,20 +46,22 @@ if (form) {
     e.preventDefault();
     const data = new FormData(form);
     data.set("Need", $("need").selectedOptions[0].text);
-    const text = "Mobile Demon request\n" + [...data].filter(x => x[1]).map(x => x[0] + ": " + x[1]).join("\n");
-    $("out").value = text;
-    $("out").hidden = false;
-    if (PHONE) {
-      $("status").textContent = "Opening your messages. Press send there.";
-      location.href = "sms:" + PHONE + "?&body=" + encodeURIComponent(text);
-      return;
-    }
+    const text = [...data].filter(x => x[1] && x[0] !== "_honey").map(x => x[0] + ": " + x[1]).join("\n");
+    $("send").disabled = true;
+    $("status").textContent = "Sending…";
     try {
-      await navigator.clipboard.writeText(text);
-      $("status").textContent = "Copied. Paste it into a message to Mobile Demon. It has not been sent yet.";
+      if (!FORM_URL) throw new Error("FORM_URL is not set");
+      const res = await fetch(FORM_URL, {
+        method: "POST", headers: { Accept: "application/json" }, body: data, signal: AbortSignal.timeout(15000)
+      });
+      const out = await res.json();
+      if (!res.ok || String(out.success) !== "true") throw new Error(out.message);
+      form.reset();
+      try { sessionStorage.removeItem("draft"); } catch {}
+      $("status").textContent = "Request sent. We'll contact you at the number you gave.";
     } catch {
-      $("out").select();
-      $("status").textContent = "Copy the text below and message it to Mobile Demon.";
+      $("status").textContent = "Your request didn't send. Try again" + (PHONE ? " or call " + PHONE + "." : " in a minute.");
     }
+    $("send").disabled = false;
   };
 }

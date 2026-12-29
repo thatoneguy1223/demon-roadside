@@ -48,3 +48,6 @@ label{display:block;font-weight:600;margin-bottom:18px}
 input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--muted);border-radius:4px}
 footer{background:var(--asphalt);color:#d5d9dd;padding:36px 0}
 @media(max-width:760px){.split{grid-template-columns:1fr}section,.hero{padding:44px 0}}
+.dock{display:none}
+@media(max-width:760px){.dock{display:flex;gap:8px;position:sticky;bottom:0;background:var(--asphalt);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.dock .btn{flex:1;text-align:center;margin:0}nav{font-size:.95rem;gap:2px 14px}}
+@media(max-width:760px){nav .go{display:none}}

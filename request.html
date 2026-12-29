@@ -3,9 +3,9 @@
 <title>Request help | Mobile Demon</title><meta name="description" content="Send your location, vehicle and problem to Mobile Demon.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700;800&display=swap">
-<link rel="stylesheet" href="styles.css"></head><body>
+<link rel="stylesheet" href="styles.css"><link rel="icon" href="favicon.svg"><meta property="og:title" content="Mobile Demon"><meta property="og:description" content="Mobile auto repair and roadside help in Franklin County, MO."></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar"><a class="brand" href="index.html">Mobile <b>Demon</b></a><nav aria-label="Main"><a href="services.html">Services</a><a href="service-area.html">Service area</a><a href="pay.html">Pay</a><a href="request.html" aria-current=page class=go>Request help</a></nav></div></header>
+<header><div class="wrap bar"><a class="brand" href="index.html">Mobile <b>Demon</b></a><nav aria-label="Main"><a href="services.html">Services</a><a href="service-area.html">Service area</a><a href="safety.html">Breakdown tips</a><a href="pay.html">Pay</a><a href="request.html" aria-current=page class=go>Request help</a></nav></div></header>
 <main id="main"><section class="dark top"><div class="wrap"><h1>Request help</h1><p class="lead">In danger or in a traffic lane? Call 911 first.</p></div></section><div class="stripe"></div><section class=""><div class="wrap"><form id="req"><label>What do you need?<select name="Need" id="need"><option value="battery">Jump starts and batteries</option><option value="tire">Tires and wheels</option><option value="electrical">Electrical and scan diagnostics</option><option value="mechanical">Brakes and light mechanical</option><option value="other">Not sure</option></select></label>
 <label>Where are you?<input name="Location" required placeholder="Address, business, or highway exit / milepost"></label>
 <p><button type="button" class="btn line" id="gps">Add my GPS location</button></p>
@@ -14,6 +14,6 @@
 <label>What is it doing?<textarea name="Problem" rows="4" required placeholder="No crank, cranks but won't start, dash lights, leaks, noises"></textarea></label>
 <label>Your name and phone<input name="Contact" required></label>
 <button class="btn" id="send">Copy my request</button>
-<p id="status" role="status"></p><textarea id="out" rows="8" readonly hidden aria-label="Your request"></textarea></form></div></section></main>
-<footer><div class="wrap"><p class="brand">Mobile <b>Demon</b></p><p>Mobile auto repair and roadside help in Franklin County, Missouri.</p><p>&copy; 2026 Mobile Demon</p></div></footer>
+<button type="button" class="btn line" id="share" hidden>Share my request</button><p id="status" role="status"></p><textarea id="out" rows="8" readonly hidden aria-label="Your request"></textarea></form></div></section></main>
+<footer><div class="wrap"><p class="brand">Mobile <b>Demon</b></p><p>Mobile auto repair and roadside help in Franklin County, Missouri.</p><p>&copy; 2026 Mobile Demon</p></div></footer><div class="dock"><a class="btn" href="request.html">Request help</a></div>
 <script src="app.js"></script></body></html>

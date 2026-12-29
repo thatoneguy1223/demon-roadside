@@ -1,5 +1,5 @@
 // Put your dispatch number here, e.g. "+16365550123", to send requests by text.
-const FORM_URL = ""; // your Cloudflare Worker address, https://....workers.dev
+const FORM_URL = "https://lucky-waterfall-628e.kadesteven1213.workers.dev/"; // your Cloudflare Worker
 const PHONE = "";
 const CASH_APP = ""; // your $cashtag, e.g. "$YourName"
 const PAYPAL = "";   // your PayPal.Me name

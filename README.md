@@ -1,13 +1,11 @@
-# Mobile Demon — Roadside & Mobile Auto Repair
+# Mobile Demon website
 
-Editorial, dark-slate customer landing page built for **GitHub Pages**.
+Pages: index, services, service-area, request, pay (plus styles.css and app.js).
 
-## Files
-- `index.html` — Landing page with dispatch intake checklist, service matrix, operating standards, coverage corridor, and Cash App / PayPal links
-- `styles.css` — Responsive stylesheet with `Instrument Serif` + `Plus Jakarta Sans` typography
-- `README.md` — Deployment notes
+## Before going live
+1. In `app.js`, set `PHONE` to your dispatch number. Until then, the request form only copies the message.
+2. In `pay.html`, replace the generic Cash App and PayPal links with your own payment links.
+3. Add your phone number to the pages if you want callers.
 
-## GitHub Pages Deployment
-1. Upload `index.html`, `styles.css`, and `README.md` to the root of your repository.
-2. Open **Settings -> Pages**.
-3. Select **Deploy from a branch** -> `main` -> `/ (root)` and save.
+## GitHub Pages
+Upload all files to the repository root, then Settings -> Pages -> Deploy from a branch -> main -> / (root).
